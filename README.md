@@ -14,7 +14,7 @@ The landing page keeps the animated head and clickable brain. The account worksp
 - Adaptive per-user rolling baselines, robust deviation detection, multimodal fusion, sleep trends, and simple continuation estimates.
 - Built-in statistical summaries calculated in the browser, without an API key or external data transfer.
 - Optional Groq AI explanations generated on the server, with fresh provider-specific consent and persistent database rate limiting.
-- Safe statistical fallback when the provider is unconfigured, rate limited or unavailable.
+- Safe statistical fallback when the provider is unconfigured , rate limited or unavailable.
 - Record export, atomic record deletion, and optional permanent account deletion.
 
 ## Run
